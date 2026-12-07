@@ -288,6 +288,9 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 .source-dates>div{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 12px}
 .source-dates dd{margin:0;font-variant-numeric:tabular-nums}
 
+/* Card lists show the opening lines of the summary; the full text stays in the detail view (2026-12-07). */
+.paper-reading .summary{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+
 /* Optional three-destination navigation and offline conference program. */
 body.has-program{padding-bottom:calc(90px + env(safe-area-inset-bottom,0px))}
 .has-program .tabs{position:fixed;z-index:8;bottom:0;left:0;right:0;margin:0;padding:6px max(12px,env(safe-area-inset-left,0px)) calc(6px + env(safe-area-inset-bottom,0px));gap:6px;border:0;border-top:1px solid var(--line);background:var(--paper);box-shadow:0 -3px 20px #192b3208}
